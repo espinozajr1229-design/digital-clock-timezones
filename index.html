@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock - Multiple Time Zones</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🕐 Global Time Zone Clock</h1>
+            <p>Real-time display across multiple time zones</p>
+        </header>
+
+        <div class="controls">
+            <div class="timezone-input">
+                <input type="text" id="timezoneInput" placeholder="Enter timezone (e.g., America/New_York)">
+                <button id="addBtn">Add Timezone</button>
+            </div>
+            <button id="resetBtn" class="reset-btn">Reset to Defaults</button>
+        </div>
+
+        <div class="clocks-container" id="clocksContainer">
+            <!-- Clocks will be generated here -->
+        </div>
+
+        <div class="timezone-list">
+            <h3>Available Timezones:</h3>
+            <input type="text" id="searchTimezone" placeholder="Search timezones..." class="search-input">
+            <div id="timezonesList" class="timezones-scroll"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
